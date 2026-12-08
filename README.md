@@ -4,6 +4,8 @@ CineScope is a Streamlit movie discovery platform with preference-based recommen
 a personal watchlist, and optional global metadata from TMDb. The MovieLens research
 pages include user clustering, collaborative recommendations, and held-out model evaluation.
 
+[Read the project report](docs/REPORT.md)
+
 ## Problem and objectives
 
 The typical MovieLens user has rated only a fraction of the catalog. The project
