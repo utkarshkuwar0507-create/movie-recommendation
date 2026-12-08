@@ -1,0 +1,10 @@
+services:
+  cinescope:
+    build: .
+    ports:
+      - "127.0.0.1:${CINESCOPE_PORT:-8520}:8501"
+    environment:
+      TMDB_API_KEY: "${TMDB_API_KEY:-}"
+    volumes:
+      - ./data:/app/data
+

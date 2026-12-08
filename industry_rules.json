@@ -1,0 +1,7 @@
+{
+  "IN": {"hi":"Bollywood / Hindi Cinema","te":"Telugu Cinema","ta":"Tamil Cinema","kn":"Kannada Cinema","ml":"Malayalam Cinema","bn":"Bengali Cinema","mr":"Marathi Cinema","pa":"Punjabi Cinema","*":"Other Indian Cinema"},
+  "US":{"*":"Hollywood / US Cinema"}, "KR":{"*":"Korean Cinema"},
+  "JP":{"*":"Japanese Cinema"}, "CN":{"*":"Chinese Cinema"}, "HK":{"*":"Hong Kong Cinema"},
+  "FR":{"*":"French Cinema"}, "ES":{"*":"Spanish Cinema"}, "DE":{"*":"German Cinema"},
+  "IT":{"*":"Italian Cinema"}, "TR":{"*":"Turkish Cinema"}, "IR":{"*":"Iranian Cinema"}
+}

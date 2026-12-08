@@ -1,0 +1,11 @@
+streamlit>=1.50,<2
+plotly>=6,<7
+pandas>=2.2,<3
+numpy>=1.26,<3
+scikit-learn>=1.6,<2
+matplotlib>=3.9,<4
+seaborn>=0.13,<1
+threadpoolctl>=3.5,<4
+certifi>=2025.1.31
+requests>=2.32,<3
+python-dotenv>=1,<2

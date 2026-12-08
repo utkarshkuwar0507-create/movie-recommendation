@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+data/ml-100k/
+.env
+data/*.sqlite3*
+.venv-cache/

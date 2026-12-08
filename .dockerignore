@@ -1,0 +1,13 @@
+.git
+.agents
+.codex
+.aws
+.env
+.env.*
+.venv
+.venv-cache
+**/__pycache__
+**/*.pyc
+data/ml-100k/
+data/*.sqlite3*
+tests/
